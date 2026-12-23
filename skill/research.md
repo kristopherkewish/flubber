@@ -18,4 +18,4 @@ Roughly 4-8 searches per run. Check `research-notes.md` first and skip topics re
 - Do not invent URLs or version numbers.
 
 ## Caching
-Append to `D:\flubber\state\research-notes.md` a dated entry: topic, key findings, URLs. Remove entries older than 90 days when you touch the file.
+Append to `~/dev/flubber/state/research-notes.md` a dated entry: topic, key findings, URLs. Remove entries older than 90 days when you touch the file.

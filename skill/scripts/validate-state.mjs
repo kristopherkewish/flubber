@@ -1,9 +1,10 @@
 // Usage: node validate-state.mjs [stateDir]
 // Checks that next-project state files exist and have the expected shape.
+import { fileURLToPath } from 'node:url';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
-const stateDir = process.argv[2] ?? 'D:\\flubber\\state';
+const stateDir = process.argv[2] ?? fileURLToPath(new URL('../../state', import.meta.url));
 const taxonomyPath = join(import.meta.dirname, '..', 'taxonomy.json');
 
 const levels = ['untouched', 'shallow', 'solid'];
